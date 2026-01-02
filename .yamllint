@@ -1,0 +1,12 @@
+extends: default
+
+ignore: |
+  **/node_modules/**
+  .git/**
+  client/dist/**
+  server/venv/**
+  conda/recipe/meta.yaml
+
+rules:
+  line-length: disable
+  document-start: disable

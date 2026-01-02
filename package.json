@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "corepack": "^0.34.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.17",
+    "json-schema-to-typescript": "^15.0.4"
+  },
+  "pnpm": {
+    "overrides": {
+      "esbuild": ">=0.25.0",
+      "undici": ">=5.29.0",
+      "@modelcontextprotocol/sdk": ">=1.0.4",
+      "path-to-regexp@6": "6.3.0",
+      "send": ">=0.19.0"
+    }
+  }
+}

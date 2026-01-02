@@ -1,0 +1,15 @@
+{
+  "name": "@quanux/signalr-bridge",
+  "private": true,
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "start": "node ./index.mjs"
+  },
+  "dependencies": {
+    "@microsoft/signalr": "^8.0.0",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "ws": "^8.18.3"
+  }
+}
